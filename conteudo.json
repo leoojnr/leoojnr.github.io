@@ -1,0 +1,1017 @@
+{
+ "rascunho": false,
+ "inicio": {
+  "frase": "Diretor criativo no Rio de Janeiro. Faço vídeo, foto, cobertura de eventos e campanhas.",
+  "olhos": [
+   [
+    "img/ev-ibiorg-1.webp",
+    "img/lr-maes-1.webp",
+    "img/c-ceia-1.webp"
+   ],
+   [
+    "img/niver.webp",
+    "img/ft-gastro-3.webp",
+    "img/v-braunna1.jpg"
+   ]
+  ]
+ },
+ "trabalhos": [
+  {
+   "id": "la-rose",
+   "nome": "Sistemas e sites",
+   "legenda": "La Rose, do catálogo ao pedido entregue",
+   "olhos": [
+    [
+     "img/tela-pedidos.webp",
+     "img/tela-catalogo.webp",
+     "img/tela-calendario.webp"
+    ],
+    [
+     "img/lr-natal-1.webp",
+     "img/lr-maes-1.webp",
+     "img/lr-natal-3.webp"
+    ]
+   ]
+  },
+  {
+   "id": "para-marcas",
+   "nome": "Para marcas",
+   "legenda": "Vídeo, carrossel, foto e direção criativa",
+   "olhos": [
+    [
+     "img/c-ceia-1.webp",
+     "img/yt-oncast.webp",
+     "img/ft-gastro-3.webp"
+    ],
+    [
+     "img/v-braunna1.jpg",
+     "img/ms-3.webp",
+     "img/ft-oceana-1.webp"
+    ]
+   ]
+  },
+  {
+   "id": "para-pessoas",
+   "nome": "Para pessoas",
+   "legenda": "Foto e vídeo de festas em família",
+   "olhos": [
+    [
+     "img/niver.webp",
+     "img/reacao.webp"
+    ],
+    [
+     "img/beijo.webp",
+     "img/cupcakes.webp"
+    ]
+   ]
+  },
+  {
+   "id": "eventos",
+   "nome": "Eventos",
+   "legenda": "Cobertura em foto e vídeo",
+   "olhos": [
+    [
+     "img/ev-ibiorg-1.webp",
+     "img/ev-ibiorg-4.webp"
+    ],
+    [
+     "img/ev-ibiorg-8.webp",
+     "img/ev-bolo-1.webp"
+    ]
+   ]
+  },
+  {
+   "id": "canais",
+   "nome": "Meus canais",
+   "legenda": "Podcast, vídeos e textos",
+   "olhos": [
+    [
+     "img/leo-olho-e.webp"
+    ],
+    [
+     "img/leo-olho-d.webp"
+    ]
+   ]
+  }
+ ],
+ "como": {
+  "titulo": "O criativo não funciona sozinho.",
+  "texto": "Um olho na ideia, outro no que ela vira.",
+  "criativo": {
+   "nome": "Criativo",
+   "foto": "img/cobrindo.webp"
+  },
+  "analitico": {
+   "nome": "Analítico",
+   "foto": "img/tela-calendario.webp"
+  }
+ },
+ "paginas": {
+  "la-rose": {
+   "titulo": "Da vontade ao pedido.",
+   "texto": "La Rose, confeitaria familiar no Rio. Trabalho junto desde o início, em 2018. Participo da marca e das campanhas, e desenhei o site de pedidos e o sistema que organiza a cozinha.",
+   "capa": "img/lr-pascoa-3.webp",
+   "capa_alt": "Mesa de Páscoa rosa com ovos de colher e flores",
+   "blocos": [
+    {
+     "tipo": "sistema",
+     "titulo": "O pedido saiu do papel.",
+     "video": "video/sistema.mp4",
+     "capa": "img/v-sistema.webp",
+     "duracao": "1min11, com som",
+     "antes": [
+      "Antes",
+      "O pedido ficava no papel e em vários grupos de WhatsApp. Cada pessoa sabia um pedaço."
+     ],
+     "depois": [
+      "Hoje",
+      "O cliente escolhe no catálogo, e o pedido chega pronto para quem produz, entrega e cobra."
+     ],
+     "papel": "Estudei a rotina de uma confeitaria e desenhei cada tela em cima dela. O desenvolvimento foi com IA.",
+     "caminho": "O caminho de um pedido",
+     "telas": [
+      {
+       "tela": "catalogo",
+       "nome": "Catálogo",
+       "frase": "A pessoa escolhe no site, marca a retirada e paga por Pix."
+      },
+      {
+       "tela": "pedidos",
+       "nome": "Pedidos",
+       "frase": "O dia inteiro numa tela: quem retira, quem recebe e quanto falta pagar."
+      },
+      {
+       "tela": "calendario",
+       "nome": "Calendário",
+       "frase": "Entregas, datas fortes e horários bloqueados no mesmo lugar."
+      },
+      {
+       "tela": "producao",
+       "nome": "Produção",
+       "frase": "Soma os pedidos e mostra quanto fazer de cada doce."
+      },
+      {
+       "tela": "recibo",
+       "nome": "Recibo",
+       "frase": "Sai pronto, com tudo o que foi combinado."
+      },
+      {
+       "tela": "clientes",
+       "nome": "Clientes",
+       "frase": "Na próxima vez, você já sabe quem é e o que essa pessoa não pode comer."
+      }
+     ],
+     "chamada": "Quer organizar o seu negócio assim?"
+    },
+    {
+     "tipo": "albuns",
+     "titulo": "Campanhas",
+     "itens": [
+      {
+       "nome": "Páscoa",
+       "itens": [
+        {
+         "foto": "img/lr-pascoa-3.webp",
+         "alt": "Mesa de Páscoa rosa com três ovos e flores"
+        },
+        {
+         "foto": "img/lr-pascoa-1.webp",
+         "alt": "Ovo de colher com brigadeiro sobre prato"
+        },
+        {
+         "foto": "img/lr-pascoa-2.webp",
+         "alt": "Ovo com uvas verdes e chocolate"
+        },
+        {
+         "foto": "img/lr-pascoa-4.webp",
+         "alt": "Ovos de colher vistos de cima"
+        },
+        {
+         "foto": "img/lr-pascoa-5.webp",
+         "alt": "Ovo de chocolate intenso"
+        },
+        {
+         "foto": "img/lr-pascoa-6.webp",
+         "alt": "Ovo com morango aberto ao meio"
+        },
+        {
+         "foto": "img/lr-pascoa-7.webp",
+         "alt": "Miniovos recheados"
+        },
+        {
+         "foto": "img/lr-pascoa-8.webp",
+         "alt": "Ovo com cobertura de brigadeiro"
+        },
+        {
+         "foto": "img/lr-cardapio-1.webp",
+         "alt": "Capa do cardápio de Páscoa 2026"
+        },
+        {
+         "foto": "img/lr-cardapio-2.webp",
+         "alt": "Página do cardápio: ovo surpresa de uva"
+        }
+       ]
+      },
+      {
+       "nome": "Dia das Mães",
+       "itens": [
+        {
+         "foto": "img/lr-maes-1.webp",
+         "alt": "Cesta de Dia das Mães com flores e urso"
+        },
+        {
+         "foto": "img/lr-maes-2.webp",
+         "alt": "Cesta aberta com cartão e doces"
+        },
+        {
+         "foto": "img/lr-maes-3.webp",
+         "alt": "Mão segurando o cartão da cesta"
+        },
+        {
+         "foto": "img/lr-maes-4.webp",
+         "alt": "Cartão escrito Dia das Mães"
+        },
+        {
+         "foto": "img/lr-maes-5.webp",
+         "alt": "Cesta sobre tecido rosa"
+        },
+        {
+         "foto": "img/lr-maes-6.webp",
+         "alt": "Kit em sacola transparente"
+        }
+       ]
+      },
+      {
+       "nome": "Natal",
+       "itens": [
+        {
+         "foto": "img/lr-natal-1.webp",
+         "alt": "Panetone recheado sobre caixa de Natal"
+        },
+        {
+         "foto": "img/lr-natal-2.webp",
+         "alt": "Torta de Natal em fundo vermelho"
+        },
+        {
+         "foto": "img/lr-natal-3.webp",
+         "alt": "Caixa com quatro bombons pintados"
+        },
+        {
+         "foto": "img/lr-natal-4.webp",
+         "alt": "Mão segurando a caixa de bombons"
+        }
+       ]
+      },
+      {
+       "nome": "Bolo de churros",
+       "itens": [
+        {
+         "foto": "img/lr-churros-1.webp",
+         "alt": "Bolo de churros cortado"
+        },
+        {
+         "foto": "img/lr-churros-2.webp",
+         "alt": "Bolo de churros inteiro com uma fatia aberta"
+        },
+        {
+         "foto": "img/lr-churros-3.webp",
+         "alt": "Detalhe da canela sobre o bolo"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "capa_tela": "img/tela-catalogo.webp"
+  },
+  "para-marcas": {
+   "titulo": "Para marcas",
+   "texto": "Vídeo, foto, carrossel e direção criativa.",
+   "blocos": [
+    {
+     "tipo": "youtube",
+     "titulo": "Vídeos institucionais",
+     "itens": [
+      {
+       "yt": "Qa9o_FZbbH0",
+       "capa": "img/yt-onbrokers.webp",
+       "titulo": "Grupo On Brokers",
+       "de": "Imobiliária"
+      },
+      {
+       "yt": "mn2MIHqSulU",
+       "capa": "img/yt-papo.webp",
+       "titulo": "Papo com a Nay",
+       "de": "Podcast"
+      },
+      {
+       "yt": "ApyNpzPH_k0",
+       "capa": "img/yt-oncast.webp",
+       "titulo": "OnCast",
+       "de": "Podcast"
+      },
+      {
+       "yt": "nf9Ds893_gw",
+       "capa": "img/yt-instituto.webp",
+       "titulo": "Instituto Suporte dos Sonhos",
+       "de": "Instituto"
+      },
+      {
+       "yt": "egpMnWKjMWs",
+       "capa": "img/yt-visionay.webp",
+       "titulo": "Visionay Academy",
+       "de": "Nayara Técia"
+      },
+      {
+       "yt": "DpaJJQ7y5bY",
+       "capa": "img/yt-onda.webp",
+       "titulo": "Onda Digital Energética",
+       "de": "Nayara Técia"
+      }
+     ],
+     "destaque": 2
+    },
+    {
+     "tipo": "videos",
+     "titulo": "Vídeos para o Instagram",
+     "itens": [
+      {
+       "video": "video/braunna1.mp4",
+       "capa": "img/v-braunna1.jpg",
+       "titulo": "Barra ou Recreio",
+       "de": "Braunna",
+       "trecho": "Trecho de 7 segundos, sem som",
+       "para": "Para o seu posicionamento"
+      },
+      {
+       "video": "video/imerson.mp4",
+       "capa": "img/v-imerson.jpg",
+       "titulo": "Depoimentos da imersão",
+       "de": "On Brokers, com Letícia Cerqueira e Isabela Damasceno",
+       "trecho": "Trecho de 7 segundos, sem som",
+       "para": "Para o seu evento"
+      },
+      {
+       "video": "video/studio.mp4",
+       "capa": "img/v-studio.jpg",
+       "titulo": "Dia de estúdio",
+       "de": "Clínica MS",
+       "trecho": "Trecho de 7 segundos, sem som",
+       "para": "Para o seu dia a dia"
+      },
+      {
+       "video": "video/braunna2.mp4",
+       "capa": "img/v-braunna2.jpg",
+       "titulo": "Imóvel na planta",
+       "de": "Braunna",
+       "trecho": "Trecho de 7 segundos, sem som",
+       "para": "Para explicar o que você vende"
+      },
+      {
+       "video": "video/lissoni.mp4",
+       "capa": "img/v-lissoni.jpg",
+       "titulo": "Rio Piero Lissoni",
+       "de": "On Brokers",
+       "trecho": "Trecho de 7 segundos, sem som",
+       "para": "Para a sua empresa"
+      }
+     ]
+    },
+    {
+     "tipo": "albuns",
+     "titulo": "Carrosséis",
+     "carrossel": true,
+     "itens": [
+      {
+       "nome": "Ceia do Senhor",
+       "de": "Igreja Batista Atitude Bangu",
+       "itens": [
+        {
+         "foto": "img/c-ceia-1.webp",
+         "alt": "Ceia do Senhor, página 1"
+        },
+        {
+         "foto": "img/c-ceia-2.webp",
+         "alt": "Ceia do Senhor, página 2"
+        },
+        {
+         "foto": "img/c-ceia-3.webp",
+         "alt": "Ceia do Senhor, página 3"
+        },
+        {
+         "foto": "img/c-ceia-4.webp",
+         "alt": "Ceia do Senhor, página 4"
+        },
+        {
+         "foto": "img/c-ceia-5.webp",
+         "alt": "Ceia do Senhor, página 5"
+        },
+        {
+         "foto": "img/c-ceia-6.webp",
+         "alt": "Ceia do Senhor, página 6"
+        }
+       ]
+      },
+      {
+       "nome": "Culto da Resposta",
+       "de": "Igreja Batista Atitude Bangu",
+       "itens": [
+        {
+         "foto": "img/c-resposta-1.webp",
+         "alt": "Culto da Resposta, página 1"
+        },
+        {
+         "foto": "img/c-resposta-3.webp",
+         "alt": "Culto da Resposta, página 3"
+        },
+        {
+         "foto": "img/c-resposta-4.webp",
+         "alt": "Culto da Resposta, página 4"
+        },
+        {
+         "foto": "img/c-resposta-5.webp",
+         "alt": "Culto da Resposta, página 5"
+        },
+        {
+         "foto": "img/c-resposta-6.webp",
+         "alt": "Culto da Resposta, página 6"
+        },
+        {
+         "foto": "img/c-resposta-7.webp",
+         "alt": "Culto da Resposta, página 7"
+        },
+        {
+         "foto": "img/c-resposta-8.webp",
+         "alt": "Culto da Resposta, página 8"
+        },
+        {
+         "foto": "img/c-resposta-9.webp",
+         "alt": "Culto da Resposta, página 9"
+        },
+        {
+         "foto": "img/c-resposta-10.webp",
+         "alt": "Culto da Resposta, página 10"
+        }
+       ]
+      },
+      {
+       "nome": "Domingo",
+       "de": "Igreja Batista Atitude Bangu",
+       "itens": [
+        {
+         "foto": "img/c-domingo-1.webp",
+         "alt": "Domingo, página 1"
+        },
+        {
+         "foto": "img/c-domingo-2.webp",
+         "alt": "Domingo, página 2"
+        },
+        {
+         "foto": "img/c-domingo-3.webp",
+         "alt": "Domingo, página 3"
+        },
+        {
+         "foto": "img/c-domingo-4.webp",
+         "alt": "Domingo, página 4"
+        },
+        {
+         "foto": "img/c-domingo-5.webp",
+         "alt": "Domingo, página 5"
+        },
+        {
+         "foto": "img/c-domingo-7.webp",
+         "alt": "Domingo, página 7"
+        },
+        {
+         "foto": "img/c-domingo-8.webp",
+         "alt": "Domingo, página 8"
+        },
+        {
+         "foto": "img/c-domingo-9.webp",
+         "alt": "Domingo, página 9"
+        },
+        {
+         "foto": "img/c-domingo-10.webp",
+         "alt": "Domingo, página 10"
+        }
+       ]
+      },
+      {
+       "nome": "Intimidade com o céu",
+       "de": "Igreja Batista Atitude Bangu",
+       "itens": [
+        {
+         "foto": "img/c-culto-1.webp",
+         "alt": "Intimidade com o céu, página 1"
+        },
+        {
+         "foto": "img/c-culto-2.webp",
+         "alt": "Intimidade com o céu, página 2"
+        },
+        {
+         "foto": "img/c-culto-3.webp",
+         "alt": "Intimidade com o céu, página 3"
+        },
+        {
+         "foto": "img/c-culto-4.webp",
+         "alt": "Intimidade com o céu, página 4"
+        },
+        {
+         "foto": "img/c-culto-5.webp",
+         "alt": "Intimidade com o céu, página 5"
+        },
+        {
+         "foto": "img/c-culto-6.webp",
+         "alt": "Intimidade com o céu, página 6"
+        },
+        {
+         "foto": "img/c-culto-8.webp",
+         "alt": "Intimidade com o céu, página 8"
+        },
+        {
+         "foto": "img/c-culto-9.webp",
+         "alt": "Intimidade com o céu, página 9"
+        },
+        {
+         "foto": "img/c-culto-10.webp",
+         "alt": "Intimidade com o céu, página 10"
+        }
+       ]
+      },
+      {
+       "nome": "Hora de comprar",
+       "de": "On Brokers",
+       "itens": [
+        {
+         "foto": "img/c-selic-1.webp",
+         "alt": "Hora de comprar seu imóvel, página 1"
+        },
+        {
+         "foto": "img/c-selic-2.webp",
+         "alt": "Hora de comprar seu imóvel, página 2"
+        },
+        {
+         "foto": "img/c-selic-3.webp",
+         "alt": "Hora de comprar seu imóvel, página 3"
+        },
+        {
+         "foto": "img/c-selic-4.webp",
+         "alt": "Hora de comprar seu imóvel, página 4"
+        },
+        {
+         "foto": "img/c-selic-5.webp",
+         "alt": "Hora de comprar seu imóvel, página 5"
+        }
+       ]
+      },
+      {
+       "nome": "Top 3 da semana",
+       "de": "On Brokers",
+       "itens": [
+        {
+         "foto": "img/c-top3-1.webp",
+         "alt": "Top 3 imóveis da semana, página 1"
+        },
+        {
+         "foto": "img/c-top3-2.webp",
+         "alt": "Top 3 imóveis da semana, página 2"
+        },
+        {
+         "foto": "img/c-top3-3.webp",
+         "alt": "Top 3 imóveis da semana, página 3"
+        },
+        {
+         "foto": "img/c-top3-4.webp",
+         "alt": "Top 3 imóveis da semana, página 4"
+        },
+        {
+         "foto": "img/c-top3-5.webp",
+         "alt": "Top 3 imóveis da semana, página 5"
+        },
+        {
+         "foto": "img/c-top3-6.webp",
+         "alt": "Top 3 imóveis da semana, página 6"
+        },
+        {
+         "foto": "img/c-top3-7.webp",
+         "alt": "Top 3 imóveis da semana, página 7"
+        },
+        {
+         "foto": "img/c-top3-8.webp",
+         "alt": "Top 3 imóveis da semana, página 8"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "albuns",
+     "titulo": "Fotos",
+     "itens": [
+      {
+       "nome": "Dia de estúdio",
+       "de": "Clínica MS",
+       "itens": [
+        {
+         "foto": "img/ms-1.webp",
+         "alt": "Mulher de vestido preto, em pé, no estúdio"
+        },
+        {
+         "foto": "img/ms-2.webp",
+         "alt": "Duas mulheres abraçadas, sorrindo"
+        },
+        {
+         "foto": "img/ms-3.webp",
+         "alt": "Duas mulheres abraçadas, rindo"
+        },
+        {
+         "foto": "img/ms-4.webp",
+         "alt": "Bastidor do estúdio, com luzes e fundo branco"
+        },
+        {
+         "foto": "img/ms-5.webp",
+         "alt": "Equipe filmando no estúdio"
+        }
+       ]
+      },
+      {
+       "nome": "NuNu",
+       "de": "Restaurante no VillageMall, ensaio por conta própria",
+       "itens": [
+        {
+         "foto": "img/ft-gastro-1.webp",
+         "alt": "Pratos prontos sob a luz da cozinha"
+        },
+        {
+         "foto": "img/ft-gastro-2.webp",
+         "alt": "Prato de carne sobre mesa de mármore"
+        },
+        {
+         "foto": "img/ft-gastro-3.webp",
+         "alt": "Cozinheiro finalizando os pratos"
+        },
+        {
+         "foto": "img/ft-gastro-4.webp",
+         "alt": "Prato visto de perto"
+        },
+        {
+         "foto": "img/ft-gastro-5.webp",
+         "alt": "Massa sendo finalizada"
+        }
+       ]
+      },
+      {
+       "nome": "Oceana Golf",
+       "de": "On Brokers",
+       "itens": [
+        {
+         "foto": "img/ft-oceana-1.webp",
+         "alt": "Sala de estar clara"
+        },
+        {
+         "foto": "img/ft-oceana-2.webp",
+         "alt": "Sala de jantar com luminária linear"
+        },
+        {
+         "foto": "img/ft-oceana-3.webp",
+         "alt": "Mesa de jantar e sala ao fundo"
+        },
+        {
+         "foto": "img/ft-oceana-4.webp",
+         "alt": "Quarto com prancha de surfe na parede"
+        }
+       ]
+      },
+      {
+       "nome": "Stay Ludolf",
+       "de": "On Brokers",
+       "itens": [
+        {
+         "foto": "img/ft-ludolf-1.webp",
+         "alt": "Sofá e vista do estúdio"
+        },
+        {
+         "foto": "img/ft-ludolf-2.webp",
+         "alt": "Quarto claro com mesa de trabalho"
+        },
+        {
+         "foto": "img/ft-ludolf-3.webp",
+         "alt": "Cozinha integrada com a sala"
+        }
+       ]
+      },
+      {
+       "nome": "Apartamento decorado",
+       "de": "Interiores",
+       "itens": [
+        {
+         "foto": "img/ft-praia-1.webp",
+         "alt": "Sala com painel de madeira e vista para o mar"
+        },
+        {
+         "foto": "img/ft-praia-2.webp",
+         "alt": "Varanda com plantas e poltronas"
+        },
+        {
+         "foto": "img/ft-praia-3.webp",
+         "alt": "Quarto com jardim ao fundo"
+        },
+        {
+         "foto": "img/ft-praia-4.webp",
+         "alt": "Varanda com banheira de pedra"
+        },
+        {
+         "foto": "img/ft-praia-5.webp",
+         "alt": "Sala de TV em tons de madeira"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "titulo": "Por trás do OnCast",
+     "texto": "Penso nos temas, chamo os convidados, monto o cenário e testo câmera e luz. Quando a gravação começa, está tudo pronto."
+    },
+    {
+     "tipo": "texto",
+     "titulo": "Além de Mim",
+     "texto": "Documentário da Lumos Produtora sobre câncer de mama. Participo dos bastidores, do material de apoio e dos visuais.",
+     "links": [
+      {
+       "nome": "Ver o teaser",
+       "link": "https://www.instagram.com/p/DfH2wv_yluj/"
+      },
+      {
+       "nome": "Lumos Produtora",
+       "link": "https://www.instagram.com/lumosoficial1/"
+      }
+     ]
+    }
+   ],
+   "capa": "img/ft-gastro-3.webp",
+   "capa_alt": "Cozinheiro finalizando pratos sob a luz quente da cozinha",
+   "capa_lado": "direita"
+  },
+  "para-pessoas": {
+   "titulo": "Para pessoas",
+   "texto": "Foto e vídeo de gente querida em dia importante.",
+   "blocos": [
+    {
+     "tipo": "colagem",
+     "titulo": "Aniversário de 6 anos",
+     "itens": [
+      {
+       "foto": "img/niver.webp",
+       "alt": "Menina de braços abertos atrás do bolo de aniversário"
+      },
+      {
+       "foto": "img/cupcakes.webp",
+       "alt": "Cupcakes decorados em azul e rosa"
+      }
+     ]
+    },
+    {
+     "tipo": "colagem",
+     "titulo": "Chá revelação",
+     "itens": [
+      {
+       "foto": "img/reacao.webp",
+       "alt": "Casal comemorando, em preto e branco"
+      },
+      {
+       "video": "video/cha.mp4",
+       "capa": "img/v-cha.jpg",
+       "titulo": "Chá revelação",
+       "trecho": "Trecho de 7 segundos, sem som"
+      },
+      {
+       "foto": "img/beijo.webp",
+       "alt": "Casal beijando a barriga da gestante",
+       "pos": "50% 0"
+      },
+      {
+       "foto": "img/ohbaby.webp",
+       "alt": "Letreiro de neon escrito Oh Baby"
+      },
+      {
+       "foto": "img/boygirl.webp",
+       "alt": "Doces decorados com as palavras boy e girl"
+      }
+     ]
+    }
+   ],
+   "polaroides": [
+    {
+     "foto": "img/cha-casal.webp",
+     "alt": "Casal no jardim no dia do chá revelação"
+    },
+    {
+     "foto": "img/niver.webp",
+     "alt": "Menina de braços abertos na festa de 6 anos",
+     "pos": "50% 60%"
+    },
+    {
+     "foto": "img/cha-abraco.webp",
+     "alt": "Casal abraçado ao lado das letras da festa"
+    }
+   ]
+  }
+ },
+ "eventos": {
+  "lista": [
+   {
+    "nome": "IBIORG Awards",
+    "de": "Sophia Martins no Copacabana Palace",
+    "itens": [
+     {
+      "video": "video/copa.mp4",
+      "capa": "img/v-copa.jpg",
+      "titulo": "Sophia Martins no Copacabana Palace",
+      "de": "IBIORG Awards",
+      "trecho": "Trecho de 7 segundos, sem som"
+     },
+     {
+      "foto": "img/ev-ibiorg-4.webp",
+      "alt": "Sophia Martins no palco com o prêmio"
+     },
+     {
+      "foto": "img/ev-ibiorg-10.webp",
+      "alt": "Fachada do Copacabana Palace à noite"
+     },
+     {
+      "foto": "img/ev-ibiorg-3.webp",
+      "alt": "Sophia Martins lendo a revista do evento"
+     },
+     {
+      "foto": "img/ev-ibiorg-8.webp",
+      "alt": "Sophia Martins na escada do hotel"
+     },
+     {
+      "foto": "img/ev-ibiorg-2.webp",
+      "alt": "Sophia Martins ao lado do piano"
+     },
+     {
+      "foto": "img/ev-ibiorg-1.webp",
+      "alt": "Sophia Martins no salão do Copacabana Palace"
+     },
+     {
+      "foto": "img/ev-ibiorg-5.webp",
+      "alt": "Sophia Martins com o prêmio no salão"
+     },
+     {
+      "foto": "img/ev-ibiorg-6.webp",
+      "alt": "Sophia Martins no elevador do hotel"
+     },
+     {
+      "foto": "img/ev-ibiorg-7.webp",
+      "alt": "Sophia Martins no corredor do hotel"
+     },
+     {
+      "foto": "img/ev-ibiorg-9.webp",
+      "alt": "Sophia Martins de perfil na escada"
+     }
+    ]
+   },
+   {
+    "nome": "Imersão",
+    "de": "On Brokers",
+    "itens": [
+     {
+      "video": "video/imerson.mp4",
+      "capa": "img/v-imerson.jpg",
+      "titulo": "Depoimentos da imersão",
+      "de": "On Brokers, com Letícia Cerqueira e Isabela Damasceno",
+      "trecho": "Trecho de 7 segundos, sem som"
+     }
+    ]
+   },
+   {
+    "nome": "Open Door",
+    "de": "On Brokers",
+    "itens": [
+     {
+      "video": "video/opendoor.mp4",
+      "capa": "img/v-opendoor.jpg",
+      "titulo": "Open Door",
+      "de": "On Brokers",
+      "trecho": "Trecho de 7 segundos, sem som"
+     }
+    ]
+   },
+   {
+    "nome": "Festa de 6 anos",
+    "de": "On Brokers",
+    "itens": [
+     {
+      "foto": "img/ev-bolo-1.webp",
+      "alt": "Brinde com o bolo de 6 anos"
+     },
+     {
+      "foto": "img/ev-bolo-2.webp",
+      "alt": "Bolo preto e dourado e bolo branco"
+     }
+    ]
+   }
+  ]
+ },
+ "canais": [
+  {
+   "nome": "Devaneios & Autocríticas",
+   "texto": "Podcast com a Silvya Lopes. Dois amigos pensando alto sobre marketing, criatividade e comportamento.",
+   "link": "https://open.spotify.com/show/5dyBQkfjDIiqDw39qTfMKt"
+  },
+  {
+   "nome": "YouTube",
+   "texto": "Vídeos e bastidores.",
+   "link": "https://www.youtube.com/@leoojnr"
+  },
+  {
+   "nome": "Substack",
+   "texto": "Textos longos.",
+   "link": "https://leoowenderoschy.substack.com/"
+  },
+  {
+   "nome": "Instagram",
+   "texto": "@leoojnr, o dia a dia e os trabalhos.",
+   "link": "https://www.instagram.com/leoojnr/"
+  },
+  {
+   "nome": "LinkedIn",
+   "texto": "Carreira e marketing.",
+   "link": "https://www.linkedin.com/in/leonardo-wenderoschy-de-oliveira-j%C3%BAnior-9430a4331"
+  }
+ ],
+ "depoimentos": [],
+ "formulario": {
+  "whatsapp": "5521986054752",
+  "endereco": "https://script.google.com/macros/s/AKfycbxTdzuyK_jpYDlD6u__j6HOCgI9V-WvaS_7qYgqJ8kpYTqtXnL73q46Phv0fEy2qATu/exec"
+ },
+ "cores": "vermelho",
+ "visao": "Marketing não é só rede social. É descobrir onde o cliente está, chegar do jeito certo e entregar o que a campanha prometeu.",
+ "parceiros": {
+  "titulo": "Parceiros",
+  "texto": "Gente que cria comigo quando o projeto pede.",
+  "lista": [
+   {
+    "nome": "Lumos Produtora",
+    "texto": "Produtora audiovisual: arquitetura, eventos e vídeos institucionais. Rio e São Paulo.",
+    "link": "https://www.instagram.com/lumosoficial1/",
+    "empresa": true
+   },
+   {
+    "nome": "Silvya Lopes",
+    "texto": "Social media e filmmaker."
+   },
+   {
+    "nome": "Giulliano",
+    "texto": "Automações e integrações de CRM."
+   }
+  ]
+ },
+ "focos": {
+  "img/tela-pedidos.webp": 0.25,
+  "img/tela-calendario.webp": 0.25,
+  "img/lr-natal-1.webp": 0.25,
+  "img/lr-natal-3.webp": 0.4,
+  "img/c-ceia-1.webp": 0.06,
+  "img/v-braunna1.jpg": 0.35,
+  "img/ms-3.webp": 0.4,
+  "img/beijo.webp": 0,
+  "img/ev-ibiorg-1.webp": 0.3,
+  "img/ev-ibiorg-4.webp": 0.14,
+  "img/ev-ibiorg-8.webp": 0.14,
+  "img/ev-bolo-1.webp": 0.05,
+  "img/cobrindo.webp": 0.2
+ },
+ "rodape": {
+  "credito": "Site criado a partir do meu olhar criativo e da minha direção, com auxílio de IA.",
+  "assina": "© 2026 Leonardo Wenderoschy",
+  "contatos": [
+   {
+    "nome": "E-mail",
+    "texto": "leoo.wenderoschy@gmail.com",
+    "link": "mailto:leoo.wenderoschy@gmail.com"
+   },
+   {
+    "nome": "Telefone e WhatsApp",
+    "texto": "(21) 98605-4752",
+    "link": "https://wa.me/5521986054752"
+   },
+   {
+    "nome": "Instagram",
+    "texto": "@leoojnr",
+    "link": "https://www.instagram.com/leoojnr/"
+   },
+   {
+    "nome": "YouTube",
+    "texto": "@leoojnr",
+    "link": "https://www.youtube.com/@leoojnr"
+   },
+   {
+    "nome": "Localização",
+    "texto": "Rio de Janeiro, Brasil"
+   }
+  ]
+ }
+}

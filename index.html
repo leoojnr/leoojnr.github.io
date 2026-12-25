@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-cores="vermelho">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="canonical" href="https://leoojnr.github.io/">
+<meta property="og:type" content="website"><meta property="og:locale" content="pt_BR"><meta property="og:url" content="https://leoojnr.github.io/">
+<meta property="og:title" content="leoojnr, diretor criativo no Rio de Janeiro"><meta property="og:description" content="Leonardo Júnior, diretor criativo no Rio de Janeiro. Vídeo, foto, eventos, direção de arte e marketing.">
+<meta property="og:image" content="https://leoojnr.github.io/img/cartao.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#EB1C0D">
+<title>leoojnr, diretor criativo no Rio de Janeiro</title>
+<meta name="description" content="Leonardo Júnior, diretor criativo no Rio de Janeiro. Vídeo, foto, eventos, direção de arte e marketing.">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Special+Gothic+Expanded+One&family=Special+Gothic:wdth,wght@75..100,400..700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="pular" href="#trabalhos">Ir para os trabalhos</a>
+<button class="barra-menu" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+<nav class="menu" id="menu" aria-label="Menu" hidden><a href="#inicio">Início</a><a href="#trabalhos">Trabalhos</a><a href="#eventos">Eventos</a><a href="#como">Como trabalho</a><a href="#sobre">Sobre</a><a href="#canais">Meus canais</a><a href="#falar">Vamos criar?</a><button class="ver-falta" id="ver-falta" type="button" hidden>Ver como visitante</button></nav>
+
+<main id="conteudo">
+<section class="inicio" id="inicio" data-campo>
+  <h1 class="nome" aria-label="leoojnr" data-olhos="nome" data-furo="1"></h1>
+  <div class="fala" data-livre><p id="frase"></p></div>
+</section>
+
+<section class="visao" id="penso" aria-label="O que eu penso de marketing"><p class="so-leitor" id="visao-lida"></p><p id="visao" aria-hidden="true"></p></section>
+
+<section class="trabalhos" id="trabalhos" aria-labelledby="t-trabalhos">
+  <h2 class="so-leitor" id="t-trabalhos">Trabalhos</h2>
+  <ul class="lista"></ul>
+  <div class="vista" aria-hidden="true"><div id="olhos-trab" data-olhos data-furo="1"></div><p id="legenda">Escolha um trabalho</p></div>
+</section>
+
+<section class="eventos" id="eventos" aria-labelledby="t-eventos"><h2 id="t-eventos">Eventos</h2><div id="eventos-lista"></div></section>
+
+<section class="como" id="como" aria-labelledby="t-como">
+  <div class="como-texto"><h2 id="t-como"></h2><p id="como-texto"></p></div>
+  <div class="como-prova"><div id="olhos-como" data-olhos aria-hidden="true"></div>
+  <div class="lados">
+    <button type="button" class="lado" data-lado="0"><b>Criativo</b></button>
+    <button type="button" class="lado" data-lado="1"><b>Analítico</b></button>
+  </div></div>
+</section>
+
+<section class="sobre" id="sobre" aria-labelledby="t-sobre">
+  <div class="lupa" id="lupa"><img src="img/leo-reticula.webp" alt="Retrato do Leonardo de frente, sério, em preto e branco pontilhado" loading="lazy" width="1135" height="1560" draggable="false"><img class="lupa-cor" src="img/leo-cor.webp" alt="" width="1135" height="1560" draggable="false"></div>
+  <div class="sobre-texto"><h2 id="t-sobre">Crio na internet desde 2020.</h2>
+  <p>Comecei pelo design. Para mostrar o que eu fazia, aprendi foto e vídeo, e foi assim que cheguei ao marketing. No voluntariado, liderei a equipe de mídia de um grupo de jovens e ensinei muita gente a criar.</p>
+  <p>Hoje dirijo o marketing do Grupo On Brokers, trabalho na marca La Rose e curso Marketing na Veiga de Almeida.</p></div>
+</section>
+
+<section class="canais" id="canais" aria-labelledby="t-canais">
+  <img src="img/leo-perto.webp" alt="Rosto do Leonardo visto de baixo, em pontos pretos" loading="lazy">
+  <div><h2 id="t-canais">Conheça minha mente</h2><ul id="lista-canais"></ul></div>
+</section>
+
+<section class="parceiros" id="parceiros" aria-labelledby="t-parceiros"><div><h2 id="t-parceiros"></h2><p id="parceiros-texto"></p></div><div id="parceiros-lista"></div></section>
+
+<section class="dizem" aria-labelledby="t-dizem"><h2 id="t-dizem">O que dizem</h2><div id="falas"></div></section>
+
+<section class="falar" id="falar" aria-labelledby="t-falar" data-campo>
+  <div class="falar-lado"><h2 id="t-falar" data-livre>Vamos criar?</h2><div class="falar-olhos" id="olhos-falar" data-olhos data-furo="1" aria-hidden="true"></div></div>
+  <form class="formulario" id="formulario" novalidate aria-label="Conte seu projeto" data-livre></form>
+</section>
+<footer class="rodape" id="rodape"></footer>
+</main>
+
+<div id="paginas"></div>
+<button class="voltar" id="voltar" type="button" hidden>Voltar</button>
+<div class="cores so-rascunho" id="cores" role="group" aria-label="Testar cores" hidden></div>
+
+<dialog class="visor" id="visor" aria-labelledby="visor-nome">
+  <div class="visor-topo"><p><b id="visor-nome"></b> <span id="visor-conta" aria-live="polite"></span></p><button type="button" class="fechar">Fechar</button></div>
+  <div class="visor-trilho" tabindex="0" role="group" aria-label="Arraste para o lado"></div>
+  <div class="visor-pe"><button type="button" class="ant">Anterior</button><button type="button" class="prox">Próxima</button></div>
+</dialog>
+
+<script src="olhos.js"></script>
+<script src="campo.js"></script>
+<script src="formulario.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
